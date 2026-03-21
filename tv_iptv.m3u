@@ -684,3 +684,7 @@ http://kwwumpig.xenontv2.xyz:80/M3JBATEL/LSW8XJMZ/96295
 http://kwwumpig.xenontv2.xyz:80/M3JBATEL/LSW8XJMZ/31527
 #EXTINF:-1 tvg-id="sportklub8.rs" tvg-name="EXYU| SPORT KLUB 8 HD HR [ LIVE EVENTS ]" tvg-logo="https://lo1.in/exyu/spkl8.png" group-title="EU | EXYU SPORTS",EXYU| SPORT KLUB 8 HD HR [ LIVE EVENTS ]
 http://kwwumpig.xenontv2.xyz:80/M3JBATEL/LSW8XJMZ/31528
+#EXTINF:-1 tvg-id="arryadia.ma" tvg-name="MA| ARRYADIA TNT FHD" tvg-logo="https://lo1.in/mor1/arriyadia.png" group-title="AR | MOROCCO",MA| ARRYADIA TNT FHD
+http://kwwumpig.xenontv2.xyz:80/M3JBATEL/LSW8XJMZ/90
+#EXTINF:-1 tvg-id="" tvg-name="MA| ARRYADIA TNT HEVC" tvg-logo="https://lo1.in/mor1/arriyadia.png" group-title="AR | MOROCCO",MA| ARRYADIA TNT HEVC
+http://kwwumpig.xenontv2.xyz:80/M3JBATEL/LSW8XJMZ/106
